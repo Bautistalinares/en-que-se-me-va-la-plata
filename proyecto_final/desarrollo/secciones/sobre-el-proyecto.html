@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="El problema que resuelve la app, lo que aprendimos de una cliente simulada y las decisiones de diseño del equipo.">
+  <title>Sobre el proyecto | ¿En qué se me va la plata?</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2308463C'/%3E%3Ctext x='16' y='23' font-size='20' font-family='Arial' font-weight='700' text-anchor='middle' fill='white'%3E$%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Poppins:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/estilos.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-plata" aria-label="Navegación principal">
+      <div class="container">
+        <a class="navbar-brand" href="../index.html"><span class="marca-logo" aria-hidden="true">$</span><span>¿En qué se me va la plata?</span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú"><span class="navbar-toggler-icon"></span></button>
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto align-items-lg-center flex-column flex-lg-row">
+            <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="como-funciona.html">Cómo funciona</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="sobre-el-proyecto.html">El proyecto</a></li>
+            <li class="nav-item ms-lg-2 mt-2 mt-lg-0"><a class="btn btn-claro" href="resumen.html">Abrir la app</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenido">
+
+    <section class="encabezado-pagina" aria-labelledby="titulo-pagina">
+      <div class="container">
+        <h1 id="titulo-pagina">Sobre el proyecto</h1>
+        <p>Qué problema resolvemos, qué aprendimos y por qué lo diseñamos así.</p>
+      </div>
+    </section>
+
+    <section class="seccion" aria-labelledby="titulo-problema">
+      <div class="container">
+        <h2 id="titulo-problema">El problema</h2>
+        <div class="row g-3">
+          <div class="col-12 col-md-6">
+            <article class="tarjeta">
+              <h3>Qué detectamos</h3>
+              <p class="mb-0">Muchas personas en Argentina no saben en qué gastan su plata y se enteran tarde de que no les alcanza hasta fin de mes.</p>
+            </article>
+          </div>
+          <div class="col-12 col-md-6">
+            <article class="tarjeta">
+              <h3>A quién ayuda</h3>
+              <p class="mb-0">A jóvenes y adultos con ingresos fijos o variables que quieren ordenar sus gastos sin aprender finanzas, usando el celular.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion seccion-clara" aria-labelledby="titulo-valen">
+      <div class="container">
+        <h2 id="titulo-valen">Lo que aprendimos de Valen</h2>
+        <p class="texto-apoyo">Simulamos una reunión con Valen, diseñadora freelance de 29 años con ingresos que cambian cada mes. Es una cliente simulada: sus respuestas son hipótesis a validar con personas reales.</p>
+        <div class="row g-3">
+          <div class="col-12 col-md-6 col-lg-3">
+            <article class="tarjeta">
+              <h3>Cargar lento hace abandonar</h3>
+              <p class="mb-0">Por eso el formulario de gasto tiene solo monto, categoría y un botón.</p>
+            </article>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <article class="tarjeta">
+              <h3>Hay plata cobrada y plata prometida</h3>
+              <p class="mb-0">Los ingresos tienen estado: cobrado o esperado.</p>
+            </article>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <article class="tarjeta">
+              <h3>Quiere el aviso antes de pasarse</h3>
+              <p class="mb-0">Hay un aviso al 80% del límite y otro al superarlo.</p>
+            </article>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <article class="tarjeta">
+              <h3>Rechaza crear una cuenta</h3>
+              <p class="mb-0">No hay registro ni cuenta: la app no pide datos personales.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion" aria-labelledby="titulo-decisiones">
+      <div class="container">
+        <h2 id="titulo-decisiones">Decisiones de diseño</h2>
+        <div class="row g-3">
+          <div class="col-12 col-md-6">
+            <article class="tarjeta">
+              <h3>Una cifra protagonista</h3>
+              <p class="mb-0">El disponible es lo primero que se ve y se explica con tres datos al lado.</p>
+            </article>
+          </div>
+          <div class="col-12 col-md-6">
+            <article class="tarjeta">
+              <h3>Separar lo confirmado de lo esperado</h3>
+              <p class="mb-0">Lo esperado va con rayado y rótulo distinto, para que la proyección no engañe.</p>
+            </article>
+          </div>
+          <div class="col-12 col-md-6">
+            <article class="tarjeta">
+              <h3>Avisar sin culpar</h3>
+              <p class="mb-0">El amarillo avisa a tiempo y el rojo solo aparece cuando algo ya se pasó, siempre con una salida a mano.</p>
+            </article>
+          </div>
+          <div class="col-12 col-md-6">
+            <article class="tarjeta">
+              <h3>Accesible desde el inicio</h3>
+              <p class="mb-0">Contraste alto, botones grandes, foco visible, uso con teclado y estados con ícono y texto, no solo color.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion seccion-clara" aria-labelledby="titulo-equipo">
+      <div class="container">
+        <h2 id="titulo-equipo">El equipo</h2>
+        <div class="row g-3">
+          <div class="col-12 col-md-4"><article class="tarjeta"><h3>Bautista Linares</h3><p class="mb-0 texto-apoyo">Integrante</p></article></div>
+          <div class="col-12 col-md-4"><article class="tarjeta"><h3>Franco Viggiano</h3><p class="mb-0 texto-apoyo">Integrante</p></article></div>
+          <div class="col-12 col-md-4"><article class="tarjeta"><h3>Manuel Carbajal</h3><p class="mb-0 texto-apoyo">Integrante</p></article></div>
+        </div>
+        <p class="mt-3 mb-0 texto-apoyo">Diseño y Desarrollo Web · UADE · Docente: Ricardo Javier Rodriguez.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="pie">
+    <div class="container d-flex flex-column flex-md-row justify-content-between gap-2">
+      <p class="mb-0">&copy; 2026 ¿En qué se me va la plata? Trabajo práctico de Diseño y Desarrollo Web, UADE.</p>
+      <p class="mb-0">Bautista Linares, Franco Viggiano y Manuel Carbajal · <a href="sobre-el-proyecto.html">Sobre el proyecto</a></p>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

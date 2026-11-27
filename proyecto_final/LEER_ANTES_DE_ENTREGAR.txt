@@ -1,0 +1,24 @@
+PROYECTO FINAL - DISEÑO Y DESARROLLO WEB
+
+La carpeta desarrollo contiene el sitio completo.
+
+Tecnologías:
+- HTML5 semántico.
+- CSS3 propio.
+- Bootstrap 5.3.8 CSS para grillas, utilidades y diseño responsive.
+- Un archivo JavaScript básico en assets/js/gastos.js.
+
+Interacción JavaScript:
+- En la página Gastos se valida que el monto sea mayor a cero y que haya una categoría seleccionada.
+- Al enviar el formulario, se agrega el movimiento al historial de la pantalla sin recargar.
+- Los datos no se guardan al cerrar o actualizar la página.
+
+Ajustes realizados:
+- Se eliminaron ventanas modales que dependían del JavaScript de Bootstrap.
+- Las preguntas frecuentes utilizan elementos HTML details/summary, sin JavaScript.
+- La navegación entre páginas utiliza enlaces HTML normales.
+
+Pendiente:
+- Completar enlace.txt y humans.txt.
+- Agregar la documentación solicitada.
+- Realizar y guardar las pruebas de QA reales.

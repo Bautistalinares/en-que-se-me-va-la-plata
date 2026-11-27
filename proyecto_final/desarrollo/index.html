@@ -1,0 +1,193 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Registrá ingresos, gastos y pagos pendientes y mirá cuánto te queda realmente para gastar y cuánto quedará a fin de mes.">
+  <title>¿En qué se me va la plata? | Controlá tu disponible real</title>
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2308463C'/%3E%3Ctext x='16' y='23' font-size='20' font-family='Arial' font-weight='700' text-anchor='middle' fill='white'%3E$%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Poppins:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/estilos.css">
+</head>
+
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-plata" aria-label="Navegación principal">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <span class="marca-logo" aria-hidden="true">$</span>
+          <span>¿En qué se me va la plata?</span>
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú"><span class="navbar-toggler-icon"></span></button>
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto align-items-lg-center flex-column flex-lg-row">
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="secciones/como-funciona.html">Cómo funciona</a></li>
+            <li class="nav-item"><a class="nav-link" href="secciones/sobre-el-proyecto.html">El proyecto</a></li>
+            <li class="nav-item ms-lg-2 mt-2 mt-lg-0"><a class="btn btn-claro" href="secciones/resumen.html">Abrir la app</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenido">
+
+    <section class="banner" aria-labelledby="titulo-banner">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-12 col-md-7">
+            <p class="etiqueta">Sin registro · Sin cuenta</p>
+            <h1 id="titulo-banner">Sabé cuánto te queda realmente para gastar</h1>
+            <p class="lead">Cargá tus ingresos, gastos y pagos pendientes en pocos segundos. Te mostramos cuánto podés gastar hoy y cuánto te quedaría a fin de mes.</p>
+            <a href="secciones/resumen.html" class="btn btn-claro btn-lg">Ver mi disponible</a>
+            <a href="secciones/como-funciona.html" class="btn btn-outline-light btn-lg ms-md-2 mt-2 mt-md-0">Cómo funciona</a>
+          </div>
+
+          <div class="col-12 col-md-5">
+            <aside class="preview" aria-label="Ejemplo de cómo se ve el resumen">
+              <div class="preview-cifra">
+                <p class="etiqueta mb-0">Disponible estimado</p>
+                <strong>$ 245.000</strong>
+                <span>Luego de pagos pendientes</span>
+              </div>
+              <div class="preview-mini">
+                <div>Ingresos<strong>$ 800.000</strong></div>
+                <div>Gastos<strong>$ 410.000</strong></div>
+                <div>Pendiente<strong>$ 145.000</strong></div>
+              </div>
+              <p class="ayuda mt-2 mb-0">Datos de ejemplo.</p>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion" aria-labelledby="titulo-problema">
+      <div class="container">
+        <h2 id="titulo-problema">¿Llegás a fin de mes sin saber en qué se fue la plata?</h2>
+        <div class="row g-3">
+          <div class="col-12 col-md-4">
+            <article class="tarjeta">
+              <span class="icono-circulo"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18h.01"/></svg></span>
+              <h3>Los precios cambian seguido</h3>
+              <p class="mb-0">Con precios que se mueven todo el tiempo, cuesta saber cuánto gastaste y cuánto te queda.</p>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-4">
+            <article class="tarjeta">
+              <span class="icono-circulo"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M8 13l4 4 4-4"/></svg></span>
+              <h3>El ingreso no siempre llega junto</h3>
+              <p class="mb-0">Sueldo, changas o clientes que pagan a 30 días: hay plata cobrada y plata prometida.</p>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-4">
+            <article class="tarjeta">
+              <span class="icono-circulo"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span>
+              <h3>Los pagos pendientes se olvidan</h3>
+              <p class="mb-0">El alquiler y los servicios todavía no salieron de la cuenta, pero esa plata ya no es tuya.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion seccion-clara" aria-labelledby="titulo-funciones">
+      <div class="container">
+        <h2 id="titulo-funciones">Qué podés hacer</h2>
+        <div class="row g-3">
+          <div class="col-12 col-md-6 col-lg-3">
+            <article class="tarjeta">
+              <span class="icono-circulo"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 6h13M8 12h13M8 18h13"/><path d="M3 6h.01M3 12h.01M3 18h.01"/></svg></span>
+              <h3>Registrar un gasto</h3>
+              <p class="mb-0">Monto y categoría en una sola pantalla. Menos de 15 segundos.</p>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-3">
+            <article class="tarjeta">
+              <span class="icono-circulo"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg></span>
+              <h3>Ver tu disponible real</h3>
+              <p class="mb-0">Una cifra grande: lo que te queda después de los pagos pendientes.</p>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-3">
+            <article class="tarjeta">
+              <span class="icono-circulo"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18h.01"/></svg></span>
+              <h3>Cuidar tus presupuestos</h3>
+              <p class="mb-0">Un límite por categoría y un aviso antes de pasarte.</p>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-3">
+            <article class="tarjeta">
+              <span class="icono-circulo"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 20V10M12 20V4M19 20v-7"/></svg></span>
+              <h3>Proyectar el fin de mes</h3>
+              <p class="mb-0">Mirá cuánto te quedaría a fin de mes sumando lo que esperás cobrar.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion" aria-labelledby="titulo-quienes">
+      <div class="container">
+        <h2 id="titulo-quienes">Para quién es</h2>
+        <div class="row g-3">
+          <div class="col-12 col-md-6">
+            <article class="tarjeta">
+              <h3>Personas con sueldo fijo</h3>
+              <p class="mb-0">Quieren ver en qué categorías se va la plata y recortar antes de quedarse sin fondos.</p>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6">
+            <article class="tarjeta">
+              <h3>Trabajadores independientes</h3>
+              <p class="mb-0">Sus ingresos cambian cada mes y necesitan estimar cuánto les va a quedar.</p>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6">
+            <article class="tarjeta">
+              <h3>Jóvenes que se independizan</h3>
+              <p class="mb-0">Quieren armar el hábito de controlar su plata desde el celular, sin saber de finanzas.</p>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6">
+            <article class="tarjeta">
+              <h3>Familias</h3>
+              <p class="mb-0">Administran un solo presupuesto y necesitan una alerta cuando una categoría se pasa.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="text-center mt-4">
+          <a href="secciones/resumen.html" class="btn btn-primary btn-lg">Probar la app</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="pie">
+    <div class="container d-flex flex-column flex-md-row justify-content-between gap-2">
+      <p class="mb-0">&copy; 2026 ¿En qué se me va la plata? Trabajo práctico de Diseño y Desarrollo Web, UADE.</p>
+      <p class="mb-0">Bautista Linares, Franco Viggiano y Manuel Carbajal · <a href="secciones/sobre-el-proyecto.html">Sobre el proyecto</a></p>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

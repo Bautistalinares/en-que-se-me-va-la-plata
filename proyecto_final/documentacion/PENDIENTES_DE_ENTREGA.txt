@@ -1,0 +1,6 @@
+Agregar:
+- brief_ux.pdf o docx
+- guia_estilo.pdf o docx
+- Uso_de_IA.pdf o docx
+- wireframes y capturas
+- QA: resultados reales de Lighthouse y validaciones W3C

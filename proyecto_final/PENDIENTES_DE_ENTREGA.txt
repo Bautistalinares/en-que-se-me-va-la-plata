@@ -1,0 +1,21 @@
+DOCUMENTACIÓN (carpeta documentacion/)
+- brief_ux.pdf o docx (investigación, arquetipos/protopersonas, problemáticas, justificación)
+- guia_estilo.pdf o docx (paleta, tipografías, espaciado, estados, tokens: ya están en :root de estilos.css)
+- wireframes/ de baja y media fidelidad
+- Diagramas de flujo de interacción (tareas críticas)
+- Uso_de_IA.pdf o docx (herramientas y versión, prompts clave, sugerencias modificadas o rechazadas, reflexión)
+- Informe individual de cada integrante (máx. media carilla)
+- Matriz de roles también dentro de la documentación
+
+QA (carpeta documentacion/qa/)
+- Lighthouse de index y resumen (Accessibility >= 90, Performance >= 80)
+- W3C Markup Validator (index y cada página de secciones/)
+- W3C CSS Validator (estilos.css)
+- WebAIM Contrast Checker (>= 4.5:1)
+- Capturas responsive a 320, 768 y 1024 px
+- Prueba en Chrome, Firefox, Safari y Edge
+
+RAÍZ
+- humans.txt: completar roles y contacto
+- enlace.txt: desplegar el sitio y pegar los links
+- Repositorio Git público o ZIP con esta estructura

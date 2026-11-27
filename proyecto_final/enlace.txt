@@ -1,0 +1,3 @@
+Sitio en vivo (GitHub Pages, Netlify o Vercel): [COMPLETAR con el link funcional]
+Repositorio Git público: [COMPLETAR]
+Wireframes y guía de estilo (Figma/Notion con permiso de visualización, si no van como PDF): [COMPLETAR]

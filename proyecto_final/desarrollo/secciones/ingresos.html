@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cargá ingresos fijos o variables y distinguí lo cobrado de lo esperado.">
+  <title>Ingresos | ¿En qué se me va la plata?</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2308463C'/%3E%3Ctext x='16' y='23' font-size='20' font-family='Arial' font-weight='700' text-anchor='middle' fill='white'%3E$%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Poppins:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/estilos.css">
+</head>
+<body class="es-app">
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-plata" aria-label="Navegación principal">
+      <div class="container">
+        <a class="navbar-brand" href="../index.html"><span class="marca-logo" aria-hidden="true">$</span><span>¿En qué se me va la plata?</span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú"><span class="navbar-toggler-icon"></span></button>
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto align-items-lg-center flex-column flex-lg-row">
+            <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="como-funciona.html">Cómo funciona</a></li>
+            <li class="nav-item"><a class="nav-link" href="sobre-el-proyecto.html">El proyecto</a></li>
+            <li class="nav-item ms-lg-2 mt-2 mt-lg-0"><a class="btn btn-claro" href="resumen.html">Abrir la app</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <nav class="nav-app" aria-label="Secciones de la app">
+    <a href="resumen.html"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg><span>Inicio</span></a>
+    <a href="gastos.html"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 6h13M8 12h13M8 18h13"/><path d="M3 6h.01M3 12h.01M3 18h.01"/></svg><span>Gastos</span></a>
+    <a href="pagos.html"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span>Pagos</span></a>
+    <a href="ingresos.html" aria-current="page"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M8 13l4 4 4-4"/></svg><span>Ingresos</span></a>
+    <a href="reportes.html"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 20V10M12 20V4M19 20v-7"/></svg><span>Reportes</span></a>
+  </nav>
+
+  <main id="contenido" class="contenedor-app">
+  <p class="etiqueta">Movimientos del mes</p><h1>Ingresos</h1>
+  <p class="texto-apoyo">Ejemplo de ingresos confirmados y esperados.</p>
+  <div class="row g-3 mb-3">
+    <div class="col-12 col-md-6"><div class="tarjeta"><span class="texto-apoyo">Confirmado</span><strong class="d-block fs-4">$ 650.000</strong></div></div>
+    <div class="col-12 col-md-6"><div class="tarjeta"><span class="texto-apoyo">Esperado</span><strong class="d-block fs-4">$ 150.000</strong></div></div>
+  </div>
+  <section class="tarjeta"><h2>Listado de ingresos</h2>
+    <ul class="lista-mov">
+      <li class="mov"><span class="mov-icono" aria-hidden="true">↗</span><span class="mov-texto"><strong>Sueldo</strong><small>Ingreso fijo · Cobrado</small></span><span class="mov-monto positivo">+$ 550.000</span></li>
+      <li class="mov"><span class="mov-icono" aria-hidden="true">↗</span><span class="mov-texto"><strong>Trabajo extra</strong><small>Ingreso variable · Cobrado</small></span><span class="mov-monto positivo">+$ 100.000</span></li>
+      <li class="mov"><span class="mov-icono" aria-hidden="true">◷</span><span class="mov-texto"><strong>Trabajo pendiente</strong><small>Ingreso variable · Esperado</small></span><span class="mov-monto">+$ 150.000</span></li>
+    </ul>
+    <p class="aviso aviso-info mb-0">Datos ilustrativos. En esta versión estática no se pueden agregar ni modificar ingresos.</p>
+  </section>
+</main>
+
+  <footer class="pie">
+    <div class="container d-flex flex-column flex-md-row justify-content-between gap-2">
+      <p class="mb-0">&copy; 2026 ¿En qué se me va la plata? Trabajo práctico de Diseño y Desarrollo Web, UADE.</p>
+      <p class="mb-0">Bautista Linares, Franco Viggiano y Manuel Carbajal · <a href="sobre-el-proyecto.html">Sobre el proyecto</a></p>
+    </div>
+  </footer>
+</body>
+</html>
