@@ -1,3 +1,0 @@
-Sitio en vivo (Netlify): https://ornate-jalebi-5698da.netlify.app
-Repositorio Git público: https://github.com/Bautistalinares/en-que-se-me-va-la-plata
-Wireframes y guía de estilo (Figma/Notion con permiso de visualización, si no van como PDF): [COMPLETAR]

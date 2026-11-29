@@ -1,1 +1,0 @@
-Guardá acá las capturas de Lighthouse, validador HTML/CSS y contraste.
